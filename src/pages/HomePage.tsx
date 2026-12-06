@@ -64,6 +64,14 @@ export default function HomePage() {
             {
               imageSrc: "https://img.b2bpic.net/free-photo/still-life-tools-nail-art_23-2150321268.jpg",
               imageAlt: "nail care products in blue bag"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265949.jpg",
+              imageAlt: "Nail art professional working on client nails"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/female-hands-with-christmas-new-year-nail-design-nude-beige-nail-polish-manicure_343596-4509.jpg",
+              imageAlt: "Female hands with nail polish manicure"
             }
           ]}
         />
