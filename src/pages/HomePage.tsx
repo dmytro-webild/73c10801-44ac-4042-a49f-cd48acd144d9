@@ -42,35 +42,35 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265951.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265951.jpg?_wi=2",
               imageAlt: "professional applying nail art"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-beauty-nail-art_23-2149249982.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-beauty-nail-art_23-2149249982.jpg?_wi=2",
               imageAlt: "hand with blue nail polish"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-nails-care-elements-arrangement-with-copy-space_23-2148697092.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-nails-care-elements-arrangement-with-copy-space_23-2148697092.jpg?_wi=2",
               imageAlt: "professional nail art tools on marble"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-nail-polish-brushes-against-white-wall_181624-39570.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-nail-polish-brushes-against-white-wall_181624-39570.jpg?_wi=2",
               imageAlt: "three nail polish brushes standing upright"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/nail-care-accessory-tools-top-view_23-2148766622.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/nail-care-accessory-tools-top-view_23-2148766622.jpg?_wi=2",
               imageAlt: "professional manicure tools on white surface"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-tools-nail-art_23-2150321268.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-tools-nail-art_23-2150321268.jpg?_wi=2",
               imageAlt: "nail care products in blue bag"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265949.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265949.jpg?_wi=1",
               imageAlt: "Nail art professional working on client nails"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/female-hands-with-christmas-new-year-nail-design-nude-beige-nail-polish-manicure_343596-4509.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/female-hands-with-christmas-new-year-nail-design-nude-beige-nail-polish-manicure_343596-4509.jpg?_wi=1",
               imageAlt: "Female hands with nail polish manicure"
             }
           ]}
@@ -87,7 +87,7 @@ export default function HomePage() {
               icon: Sparkles,
               title: "Custom Nail Art",
               description: "Detailed hand-painted designs, cat eye finishes, and intricate accents created by expert technicians.",
-              imageSrc: "https://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265949.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265949.jpg?_wi=2",
               imageAlt: "Nail art professional working on client nails"
             },
             {
@@ -101,7 +101,7 @@ export default function HomePage() {
               icon: Heart,
               title: "Classic French Tips",
               description: "Crisp white tips and soft nude bases tailored for timeless everyday elegance.",
-              imageSrc: "https://img.b2bpic.net/free-photo/female-hands-with-christmas-new-year-nail-design-nude-beige-nail-polish-manicure_343596-4509.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/female-hands-with-christmas-new-year-nail-design-nude-beige-nail-polish-manicure_343596-4509.jpg?_wi=2",
               imageAlt: "Female hands with Christmas new year nail design. Nude beige nail polish manicure"
             },
             {
